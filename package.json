@@ -1,0 +1,20 @@
+{
+  "name": "aurevo-store",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AUREVO STORE — monochrome dark storefront for watches, gua sha and beauty essentials",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "tailwindcss": "^4.1.8",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
